@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: desktop files\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 01:10+0000\n"
+"POT-Creation-Date: 2026-12-08 01:10+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
@@ -157,8 +157,8 @@ msgid "Manga template"
 msgstr ""
 
 #: krita/data/templates/comics/Manga-JpTemplate.desktop:53
-#: krita/data/templates/comics/Tsukirino.desktop:36
-#: krita/data/templates/comics/TsukirinoF.desktop:36
+#: krita/data/templates/comics/Tsukirino.desktop:37
+#: krita/data/templates/comics/TsukirinoF.desktop:37
 msgctxt "Comment"
 msgid "template for Japanese Manga-style comics"
 msgstr ""
@@ -577,7 +577,7 @@ msgctxt "Name"
 msgid "Workflow Buttons"
 msgstr ""
 
-#: plugins/python/workflow_buttons/kritapykrita_workflow_buttons.desktop:36
+#: plugins/python/workflow_buttons/kritapykrita_workflow_buttons.desktop:37
 msgctxt "Comment"
 msgid ""
 "A Python-based docker to create multi-action buttons to improve your "
